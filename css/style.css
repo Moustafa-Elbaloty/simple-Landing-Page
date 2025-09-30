@@ -380,7 +380,7 @@ section.landing .image-intro img {
 
 #Clients-Say .qout q {
     display: block;
-    width: 500px;
+    max-width: 500px;
     padding: 30px;
     margin: 0 auto;
     line-height: 1.8;
